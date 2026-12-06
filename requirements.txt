@@ -1,0 +1,12 @@
+av>=9.2,<13
+einops>=0.4,<1
+ftfy>=6.1,<7
+numpy>=1.22,<2
+Pillow>=9,<11
+regex>=2022.9
+scikit-learn>=1.1,<2
+setuptools>=61
+tqdm>=4.64
+
+# Install torch and torchvision separately for your CUDA version:
+# https://pytorch.org/get-started/locally/

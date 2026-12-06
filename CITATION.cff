@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "ADD-CLIP: Deception Detection Meets Vision-Language Models"
+message: "If you use this software, please cite the associated IJCV article."
+type: software
+authors:
+  - family-names: Zhu
+    given-names: Dongliang
+  - family-names: Hu
+    given-names: Ruimin
+  - family-names: Wang
+    given-names: Mei
+  - family-names: Guo
+    given-names: Xiang
+  - family-names: Liao
+    given-names: Liang
+  - family-names: Ye
+    given-names: Mang
+preferred-citation:
+  type: article
+  title: "Deception Detection Meets Vision-Language Models"
+  authors:
+    - family-names: Zhu
+      given-names: Dongliang
+    - family-names: Hu
+      given-names: Ruimin
+    - family-names: Wang
+      given-names: Mei
+    - family-names: Guo
+      given-names: Xiang
+    - family-names: Liao
+      given-names: Liang
+    - family-names: Ye
+      given-names: Mang
+  journal: International Journal of Computer Vision
+  volume: 134
+  year: 2026
+  doi: 10.1007/s11263-026-02932-x
